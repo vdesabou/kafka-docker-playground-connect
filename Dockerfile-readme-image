@@ -85,14 +85,14 @@ RUN confluent-hub install --no-prompt confluentinc/kafka-connect-pagerduty:lates
 RUN confluent-hub install --no-prompt confluentinc/kafka-connect-ftps:latest
 RUN confluent-hub install --no-prompt confluentinc/kafka-connect-jira:latest
 RUN confluent-hub install --no-prompt confluentinc/kafka-connect-rabbitmq-sink:latest
-RUN confluent-hub install --no-prompt confluentinc/kafka-connect-amps:latest
+#RUN confluent-hub install --no-prompt confluentinc/kafka-connect-amps:latest
 RUN confluent-hub install --no-prompt confluentinc/kafka-connect-salesforce:latest
 RUN confluent-hub install --no-prompt confluentinc/kafka-connect-salesforce-bulk-api:latest
 RUN confluent-hub install --no-prompt confluentinc/kafka-connect-github:latest
 RUN confluent-hub install --no-prompt confluentinc/kafka-connect-pivotal-gemfire:latest
 RUN confluent-hub install --no-prompt confluentinc/kafka-connect-zendesk:latest
 RUN confluent-hub install --no-prompt confluentinc/kafka-connect-gcp-bigtable:latest
-RUN confluent-hub install --no-prompt confluentinc/kafka-connect-marketo:latest
+#RUN confluent-hub install --no-prompt confluentinc/kafka-connect-marketo:latest
 RUN confluent-hub install --no-prompt confluentinc/kafka-connect-oracle-cdc:latest
 RUN confluent-hub install --no-prompt confluentinc/kafka-connect-datagen:latest
 RUN confluent-hub install --no-prompt couchbase/kafka-connect-couchbase:latest
