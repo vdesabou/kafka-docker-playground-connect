@@ -1,5 +1,8 @@
 # kafka-docker-playground-connect ![CI](https://github.com/vdesabou/kafka-docker-playground-connect/workflows/CI/badge.svg?branch=master)
 
+> ⚠️ Archived on 2026-12: kafka-docker-playground now reads connector versions from the Confluent Hub API
+> (https://api.hub.confluent.io/api/plugins). The table below is frozen.
+
 | connector  | version | license | owner | release date | documentation |
 |---|---|---|---|---|---|
 | confluentinc-connect-transforms | 1.6.4 | Confluent Software License | Confluent, Inc. | 2026-10-22 | [documentation](https://docs.confluent.io/current/connect/transforms/index.html) |
